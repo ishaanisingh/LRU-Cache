@@ -43,10 +43,3 @@ The project includes basic test scenarios covering:
 - **Concepts:** Hashing, Linked Lists, OOP, Cache Eviction Policies
 
 ---
-
-## 🚀 Future Improvements
-- Cache statistics (hit/miss ratio)
-- Thread-safe access using mutex
-- TTL-based expiration support
-
----
